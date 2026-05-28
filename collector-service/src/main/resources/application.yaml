@@ -1,0 +1,23 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: station-data-collector
+
+  rabbitmq:
+    host: localhost
+    port: 30003
+    username: guest
+    password: guest
+
+  datasource:
+    url: jdbc:postgresql://localhost:30011/postgres
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true

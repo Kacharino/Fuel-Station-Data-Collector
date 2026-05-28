@@ -1,0 +1,12 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: data-collection-receiver
+
+  rabbitmq:
+    host: localhost
+    port: 30003
+    username: guest
+    password: guest

@@ -1,0 +1,11 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: spring-app
+  rabbitmq:
+    host: localhost
+    port: 30003
+    username: guest
+    password: guest

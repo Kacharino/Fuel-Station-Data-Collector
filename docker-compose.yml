@@ -1,0 +1,22 @@
+services:
+  customer-db:
+    build: customer_db
+    ports:
+      - '30001:5432'
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+
+  station-db:
+    build: station_db
+    ports:
+      - '30011:5432'
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+
+  queue:
+    image: rabbitmq:management-alpine
+    ports:
+      - '30003:5672'
+      - '30083:15672'
